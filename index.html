@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tupapi5000</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/ui.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>tupapi5000</h1>
+    <p>Tareas, catálogo, ventas e ideas.</p>
+    <form id="login">
+      <h2>Iniciar sesión</h2>
+      <label>Usuario <input name="username" required autocomplete="username"></label>
+      <label>Contraseña <input name="password" type="password" required autocomplete="current-password"></label>
+      <button>Entrar</button>
+    </form>
+    <section id="panel" hidden>
+      <header><span id="identity"></span><button id="logout">Salir</button></header>
+      <form id="interpret">
+        <h2>Escribe tu idea</h2>
+        <label>Instrucción <textarea name="text" maxlength="2000" required placeholder="Crea una tarea llamar al cliente"></textarea></label>
+        <button>Interpretar</button>
+      </form>
+      <section id="proposal" hidden>
+        <h3>Revisa la acción propuesta</h3>
+        <pre id="proposalData"></pre>
+        <button id="confirm">Confirmar</button>
+        <button id="discard">Descartar</button>
+      </section>
+      <h2>Módulos</h2>
+      <nav id="modules"></nav>
+      <section id="editor"></section>
+      <h3>Resultados</h3>
+      <pre id="results"></pre>
+    </section>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

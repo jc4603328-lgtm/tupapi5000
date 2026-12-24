@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px system-ui, sans-serif; background: #f3f5f8; color: #172234; }
+main { max-width: 860px; margin: 24px auto; padding: 24px; background: white; border-radius: 12px; }
+h1, h2, h3 { margin: 0 0 12px; }
+form, #proposal, #editor { margin: 20px 0; }
+label { display: block; margin: 10px 0; }
+input, textarea { display: block; width: 100%; max-width: 500px; padding: 9px; font: inherit; border: 1px solid #aab4c2; border-radius: 5px; }
+textarea { min-height: 80px; }
+button { font: inherit; cursor: pointer; margin: 4px; padding: 8px 14px; border: 1px solid #405578; background: #e7eefb; color: #16294b; border-radius: 6px; }
+header, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+header { justify-content: space-between; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #eef1f5; padding: 12px; border-radius: 6px; }
+#message { color: #8b2517; }
+[hidden] { display: none !important; }
